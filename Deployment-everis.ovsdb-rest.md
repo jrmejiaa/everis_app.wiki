@@ -1,0 +1,3 @@
+# Deployment
+
+This app was created to work directly with REST API, therefore it is the **only** way to make the changes in the manager device. The Everis OVSDB REST works with the [Swagger Documentation](https://wiki.onosproject.org/display/ONOS/Generating+Swagger+documentation+for+the+REST+API) of ONOS, to make the test that we want to achieve, we are going to work directly in the Swagger Documentation of the ONOS machine were the app was uploaded. The IP address should be something like this <http://<ONOS_IP>:8181/onos/v1/docs>
