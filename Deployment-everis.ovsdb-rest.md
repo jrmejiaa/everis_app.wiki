@@ -17,7 +17,7 @@ Once you have set the manager in the OVS Machine, you should see the manager in 
 
 The swagger documentation has the JSON that you need to send to use the different POST that we have developed to manage the switches in the manager device that you have added. To create a Bridge for example the structure is shown below.
 
-``json
+```json
 {
   "ovsdb-ip": "192.168.0.8",
   "bridge-name": "br-1"
